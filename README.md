@@ -10,10 +10,10 @@ A responsive personal portfolio built with HTML, CSS and JavaScript.
 
 Repository: https://github.com/Aishwarya26953/portfolio
 
+live demo: 
+
 ## Included
 - `index.html` — responsive portfolio website
 - `assets/Aishwarya_Resume.pdf` — resume
 - `assets/aishwarya-profile.jpeg` — profile photo
 
-## Accuracy
-The portfolio describes web development, Python and AI/ML project experience based on the supplied resume. It does not claim full-stack developer expertise. Four projects are featured; the GitHub profile link directs visitors to additional repositories.
