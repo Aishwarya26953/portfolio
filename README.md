@@ -8,7 +8,8 @@ A responsive personal portfolio built with HTML, CSS and JavaScript.
 3. Commit changes to the branch configured for GitHub Pages (usually `main`).
 4. In **Settings → Pages**, confirm deployment from the correct branch and `/ (root)`.
 
-Repository: https://github.com/Aishwarya26953/portfolio
+Repository: https://github.com/Aishwarya26953/portfolio 
+
 Live Demo: https://aishwarya26953.github.io/portfolio/
 
 ## Included
