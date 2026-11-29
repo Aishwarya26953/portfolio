@@ -10,7 +10,7 @@ A responsive personal portfolio built with HTML, CSS and JavaScript.
 
 Repository: https://github.com/Aishwarya26953/portfolio
 
-live demo: 
+Live demo: https://aishwarya26953.github.io/portfolio/
 
 ## Included
 - `index.html` — responsive portfolio website
