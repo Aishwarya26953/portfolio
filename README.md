@@ -9,6 +9,7 @@ A responsive personal portfolio built with HTML, CSS and JavaScript.
 4. In **Settings → Pages**, confirm deployment from the correct branch and `/ (root)`.
 
 Repository: https://github.com/Aishwarya26953/portfolio
+Live Demo: https://aishwarya26953.github.io/portfolio/
 
 ## Included
 - `index.html` — responsive portfolio website
