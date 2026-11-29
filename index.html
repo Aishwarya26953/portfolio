@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="M A Aishwarya — Computer Science and Engineering student building AI-powered and full-stack applications.">
+  <title>M A Aishwarya | AI & Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090d19;--panel:#11182a;--panel2:#151f34;--text:#edf2ff;--muted:#9ba8c2;--line:rgba(178,197,238,.14);--aqua:#70e1d1;--violet:#a995ff;--pink:#f39acb;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(94,83,178,.18),transparent 34%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .mono,.eyebrow,.tag,.nav-cta{font-family:"DM Mono",monospace}
+    header{position:sticky;top:0;z-index:20;background:rgba(9,13,25,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:-.05em;font-size:1.1rem}.brand span{color:var(--aqua)}
+    .links{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:.88rem}.links a:hover{color:var(--aqua)}
+    .nav-cta{border:1px solid rgba(112,225,209,.45);color:var(--aqua);padding:9px 14px;border-radius:8px;font-size:.78rem}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:8px;font-size:1.1rem}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:55px;padding:95px 0 105px}
+    .eyebrow{font-size:.78rem;color:var(--aqua);letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.04;letter-spacing:-.075em;margin:22px 0 24px}
+    h1 .gradient{background:linear-gradient(100deg,var(--aqua),#a9a0ff 58%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{max-width:660px;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:9px;font-weight:700;font-size:.9rem;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:var(--aqua);color:#071513;border-color:var(--aqua)}.btn:hover{transform:translateY(-3px);border-color:var(--aqua)}
+    .hero-card{position:relative;background:linear-gradient(145deg,rgba(112,225,209,.13),rgba(169,149,255,.1));border:1px solid var(--line);border-radius:24px;padding:27px;box-shadow:0 30px 90px rgba(0,0,0,.25)}
+    .orbit{height:240px;display:grid;place-items:center;position:relative}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(112,225,209,.28);border-radius:50%;width:210px;height:210px}
+    .orbit:after{width:155px;height:155px;border-color:rgba(169,149,255,.45)}
+    .monogram{width:112px;height:112px;border-radius:30px;display:grid;place-items:center;background:linear-gradient(145deg,var(--aqua),var(--violet));color:#0b1020;font-size:2.5rem;font-weight:800;letter-spacing:-.08em;box-shadow:0 0 70px rgba(112,225,209,.22)}
+    .orbit-dot{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--pink);top:30px;right:80px;box-shadow:0 0 20px var(--pink)}
+    .card-caption{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.83rem}
+    .card-caption strong{display:block;color:var(--text);font-size:1rem;margin-bottom:4px}
+    .quick-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+    .stat{background:rgba(7,12,25,.38);border:1px solid var(--line);border-radius:12px;padding:14px 10px;text-align:center}
+    .stat b{display:block;color:var(--aqua);font-size:1.25rem}.stat small{color:var(--muted);font-size:.68rem}
+    section{padding:88px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}
+    .section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;margin:8px 0 0}
+    .section-head p{color:var(--muted);max-width:440px;margin:0;font-size:.9rem}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+    .panel{background:linear-gradient(145deg,rgba(21,31,52,.92),rgba(14,21,37,.92));border:1px solid var(--line);border-radius:17px;padding:26px}
+    .panel p{color:var(--muted);margin:0 0 13px}.panel p:last-child{margin-bottom:0}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{padding:17px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
+    .fact span{display:block;color:var(--muted);font-size:.72rem;margin-bottom:6px}.fact b{font-size:.92rem}
+    .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+    .skill-group h3{margin:0 0 15px;font-size:1rem}.tags{display:flex;flex-wrap:wrap;gap:9px}
+    .tag{font-size:.74rem;padding:7px 10px;border:1px solid var(--line);border-radius:7px;color:#cbd6ed;background:rgba(255,255,255,.025)}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+    .project{position:relative;overflow:hidden;min-height:265px;display:flex;flex-direction:column}
+    .project:before{content:"";position:absolute;width:160px;height:160px;border-radius:50%;right:-80px;top:-80px;background:rgba(112,225,209,.08);filter:blur(2px)}
+    .project-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .project-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(112,225,209,.12);color:var(--aqua);font-size:1.15rem}
+    .project-num{font-family:"DM Mono";color:#73819d;font-size:.75rem}
+    .project h3{font-size:1.17rem;margin:0 0 10px}.project p{color:var(--muted);font-size:.88rem;margin:0 0 18px}
+    .project .tags{margin-top:auto}.project .tag{font-size:.66rem}
+    .timeline{display:grid;gap:14px}.role{display:grid;grid-template-columns:1fr auto;gap:12px}
+    .role h3{margin:0 0 4px;font-size:1rem}.role p{margin:0;color:var(--muted);font-size:.84rem}.date{font-family:"DM Mono";font-size:.72rem;color:var(--aqua);white-space:nowrap}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .education h3{margin:0 0 7px;font-size:1rem}.education p{margin:0;color:var(--muted);font-size:.85rem}
+    .award-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .award{border:1px solid var(--line);border-radius:13px;padding:19px;background:rgba(255,255,255,.025)}
+    .award b{display:block;font-size:1.4rem;color:var(--aqua)}.award span{font-size:.78rem;color:var(--muted)}
+    .certs{display:flex;flex-wrap:wrap;gap:10px}.cert{border:1px solid var(--line);border-radius:9px;padding:11px 13px;color:#cbd6ed;font-size:.8rem;background:rgba(255,255,255,.025)}
+    .contact{display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;background:linear-gradient(110deg,rgba(112,225,209,.1),rgba(169,149,255,.09));border:1px solid var(--line);border-radius:20px;padding:32px}
+    .contact h2{font-size:2rem;letter-spacing:-.05em;margin:0 0 8px}.contact p{color:var(--muted);margin:0}
+    footer{padding:25px 0;color:#8290aa;font-size:.78rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0}.hero-card{max-width:460px}.about-grid{grid-template-columns:1fr}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0d1424;padding:20px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}section{padding:66px 0}.project-grid,.skill-groups,.education{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:12px}.facts{grid-template-columns:1fr 1fr}.award-strip{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.role{grid-template-columns:1fr}.date{white-space:normal}.quick-stats{gap:7px}.stat{padding:12px 5px}.stat b{font-size:1.1rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">Aishwarya<span>.</span></a>
+    <nav class="links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="assets/Aishwarya_Resume.pdf" target="_blank" rel="noreferrer">RESUME ↗</a>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Computer Science & Engineering · India</div>
+      <h1>Building ideas<br>into <span class="gradient">intelligent</span><br>experiences.</h1>
+      <p class="intro">Hi, I’m <strong>M A Aishwarya</strong> — a Computer Science and Engineering undergraduate interested in AI-powered solutions, machine learning and full-stack development. I enjoy turning real-world problems into thoughtful, useful applications.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work ↘</a>
+        <a class="btn" href="assets/Aishwarya_Resume.pdf" target="_blank" rel="noreferrer">View resume ↗</a>
+        <a class="btn" href="mailto:mmaaishwarya@gmail.com">Let’s connect ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Profile summary">
+      <div class="orbit"><div class="orbit-dot"></div><div class="monogram">MA</div></div>
+      <div class="card-caption"><strong>M A Aishwarya</strong>AI / ML · Full-stack development · Problem solving</div>
+      <div class="quick-stats">
+        <div class="stat"><b>8.76</b><small>CGPA / 10</small></div>
+        <div class="stat"><b>06</b><small>HACKATHONS</small></div>
+        <div class="stat"><b>03</b><small>INTERNSHIPS</small></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">01 / A little about me</div><h2>Curious by nature.<br>Builder by practice.</h2></div><p>I combine a strong learning mindset with hands-on experience across web development, AI and data-driven projects.</p></div>
+    <div class="about-grid">
+      <div class="panel"><p>I’m pursuing a B.E. in Computer Science and Engineering at SKSVM Agadi College of Engineering and Technology (VTU). Through internships, hackathons and personal projects, I’ve explored building responsive web applications, integrating AI APIs and working with machine learning workflows.</p><p>I’m motivated by practical problem-solving and enjoy learning tools that help turn an idea into a working product. I’m currently seeking an entry-level opportunity where I can contribute, keep learning and grow as a software developer.</p></div>
+      <div class="facts">
+        <div class="fact"><span>Based in</span><b>Karnataka, India</b></div>
+        <div class="fact"><span>Current focus</span><b>AI + Full Stack</b></div>
+        <div class="fact"><span>Degree</span><b>B.E. CSE</b></div>
+        <div class="fact"><span>Languages</span><b>English · Hindi · Kannada</b></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">02 / Technical toolkit</div><h2>Tools I work with.</h2></div><p>A practical toolkit spanning programming, frontend and backend development, databases and core computer science.</p></div>
+    <div class="skill-groups">
+      <div class="panel skill-group"><h3>Programming languages</h3><div class="tags"><span class="tag">Python · Intermediate</span><span class="tag">Java · Basic</span><span class="tag">C · Basic</span></div></div>
+      <div class="panel skill-group"><h3>Web development</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React.js</span><span class="tag">FastAPI</span></div></div>
+      <div class="panel skill-group"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span></div></div>
+      <div class="panel skill-group"><h3>Tools & core concepts</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Vercel</span><span class="tag">Render</span><span class="tag">DSA</span><span class="tag">OOP</span><span class="tag">DBMS</span><span class="tag">REST APIs</span><span class="tag">Operating Systems</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>Projects with purpose.</h2></div><p>A selection of projects from my resume, focused on solving practical problems with AI, web technologies and data.</p></div>
+    <div class="project-grid">
+      <article class="panel project"><div class="project-top"><div class="project-icon">✿</div><span class="project-num">PROJECT / 01</span></div><h3>Perukam Patra Roga Detection System</h3><p>A mobile plant-disease detection application that analyzes captured or uploaded images and provides disease identification and treatment recommendations, with multilingual support.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Gemini API</span></div></article>
+      <article class="panel project"><div class="project-top"><div class="project-icon">⌘</div><span class="project-num">PROJECT / 02</span></div><h3>CampusConnectAI</h3><p>A smart campus management system with attendance, complaint and event management, role-based authentication, and a Gemini AI chatbot for student assistance.</p><div class="tags"><span class="tag">React.js</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Gemini AI</span></div></article>
+      <article class="panel project"><div class="project-top"><div class="project-icon">✧</div><span class="project-num">PROJECT / 03</span></div><h3>AI Coding Assistant</h3><p>An AI-powered coding assistant designed to support code generation, debugging and code explanations through an interactive application.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">OpenAI API</span></div></article>
+      <article class="panel project"><div class="project-top"><div class="project-icon">◌</div><span class="project-num">PROJECT / 04</span></div><h3>Customer Segmentation using Unsupervised Learning</h3><p>A customer segmentation workflow using RFM and behavioral features, applying multiple clustering algorithms and PCA for visualization and evaluation.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">K-Means</span><span class="tag">DBSCAN</span><span class="tag">PCA</span></div></article>
+    </div>
+    <p style="color:var(--muted);font-size:.78rem;margin-top:18px">Project source links can be added once the individual repository URLs are confirmed.</p>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">04 / Experience</div><h2>Learning by doing.</h2></div><p>Internship experience across AI/ML, web development and Java programming.</p></div>
+    <div class="timeline">
+      <div class="panel role"><div><h3>AI & ML Intern · AENEXZ</h3><p>Worked with Kaggle datasets for preprocessing, exploratory data analysis and machine-learning model development. Built practical AI solutions using Python and ML techniques.</p></div><div class="date">JAN – APR 2026 · REMOTE</div></div>
+      <div class="panel role"><div><h3>Web Development Intern · TopperRank</h3><p>Developed responsive web applications using HTML, CSS, JavaScript and React; built reusable UI components following modern frontend practices.</p></div><div class="date">AUG – OCT 2025 · REMOTE</div></div>
+      <div class="panel role"><div><h3>Java Programming Intern · InternPe</h3><p>Applied Java and object-oriented programming concepts to solve programming problems and improve debugging skills.</p></div><div class="date">DEC 2024 · REMOTE</div></div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">05 / Education & recognition</div><h2>The foundation.</h2></div></div>
+    <div class="education">
+      <div class="panel"><h3>B.E. · Computer Science and Engineering</h3><p>SKSVM Agadi College of Engineering and Technology (VTU)<br>2023–2027 · Pursuing · CGPA 8.76/10</p></div>
+      <div class="panel"><h3>Pre-University · PCMB</h3><p>Kottureshwara Pre-University College<br>2021–2023 · 85%</p></div>
+      <div class="panel"><h3>SSLC</h3><p>Gurudeva Kannada Medium Higher Primary School<br>2021 · 92.8%</p></div>
+      <div class="panel"><h3>Achievements</h3><p>Participated in 6 hackathons; received 2 Best Project Awards and 1 UI/UX Award. Earned Participation and Excellence Certificates in the Unstop Quiz Competition.</p></div>
+    </div>
+    <div style="margin-top:28px"><div class="eyebrow" style="margin-bottom:13px">CERTIFICATIONS</div><div class="certs">
+      <span class="cert">AWS · Fundamentals of Machine Learning & AI (2026)</span><span class="cert">Deloitte · Data Analytics – Forage (2026)</span><span class="cert">Tata · GenAI Powered Data Analytics – Forage (2026)</span><span class="cert">What Is Generative AI? · LinkedIn Learning (2026)</span><span class="cert">NPTEL · Soft Skills Training (2026)</span><span class="cert">IIT Bombay · Online C Programming Test (2025)</span><span class="cert">Mastering Git & GitHub (2025)</span><span class="cert">AWS · Web Development (2025)</span><span class="cert">Basic Python · Great Learning (2024)</span>
+    </div></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">06 / Let’s connect</div><h2>Have an opportunity or an idea?</h2><p>I’d be happy to connect, collaborate and keep building.</p><p style="margin-top:12px"><a href="mailto:mmaaishwarya@gmail.com" style="color:var(--aqua)">mmaaishwarya@gmail.com</a></p></div><div class="actions" style="margin:0"><a class="btn primary" href="mailto:mmaaishwarya@gmail.com">Email me ↗</a><a class="btn" href="https://github.com/Aishwarya26953" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn" href="https://linkedin.com/in/m-a-aishwarya-0b00292a3" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> M A Aishwarya. Designed with intention.</span><span class="mono">BUILT WITH HTML · CSS · JAVASCRIPT</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
